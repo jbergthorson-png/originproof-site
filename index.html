@@ -100,7 +100,31 @@
       <h2 style="text-align:center; font-size:1.9rem;">100% Self-Serve Onboarding. Ready in 60 Seconds.</h2>
       <p style="color:var(--muted); max-width:620px; margin:12px auto 28px;">No sales calls, no waiting for approval, and no software to install. Choose a 14-day free trial above or test the live chain-of-custody intake portal immediately.</p>
       </section>
-    &copy; 2026 OriginProof. Digital Chain-of-Custody &amp; AI-Use Verification.</footer>
+    &copy; 2026 OriginProof. Digital Chain-of-Custody &amp; AI-Use Verification.<div style="margin-top:12px; font-size:0.9rem; opacity:0.85;">
+  Support: <a href="mailto:thehabitstudio.shop@gmail.com" style="color:#38bdf8; text-decoration:none;">thehabitstudio.shop@gmail.com</a>
+  &nbsp;&bull;&nbsp;
+  <a href="#privacy" onclick="document.getElementById('privacyModal').style.display='flex'; return false;" style="color:#38bdf8; text-decoration:none;">Privacy Policy</a>
+  &nbsp;&bull;&nbsp;
+  <a href="#terms" onclick="document.getElementById('termsModal').style.display='flex'; return false;" style="color:#38bdf8; text-decoration:none;">Terms of Service</a>
+</div>
+
+<div id="privacyModal" onclick="if(event.target===this)this.style.display='none';" style="display:none; position:fixed; inset:0; background:rgba(0,0,0,0.75); z-index:9999; align-items:center; justify-content:center; padding:20px;">
+  <div style="background:#0f172a; color:#f8fafc; border:1px solid #38bdf8; border-radius:12px; max-width:600px; width:100%; padding:24px; text-align:left; max-height:80vh; overflow-y:auto;">
+    <h3 style="margin-top:0;">Privacy Policy</h3>
+    <p>OriginProof collects only the account, billing, and submission metadata necessary to generate SHA-256 chain-of-custody verification records. Submitted files are hashed and stored securely on AWS infrastructure.</p>
+    <p>We never sell personal information or submitted evidence to third parties. For data requests or questions, contact <a href="mailto:thehabitstudio.shop@gmail.com" style="color:#38bdf8;">thehabitstudio.shop@gmail.com</a>.</p>
+    <button onclick="document.getElementById('privacyModal').style.display='none';" class="btn btn-primary" style="margin-top:12px;">Close</button>
+  </div>
+</div>
+
+<div id="termsModal" onclick="if(event.target===this)this.style.display='none';" style="display:none; position:fixed; inset:0; background:rgba(0,0,0,0.75); z-index:9999; align-items:center; justify-content:center; padding:20px;">
+  <div style="background:#0f172a; color:#f8fafc; border:1px solid #38bdf8; border-radius:12px; max-width:600px; width:100%; padding:24px; text-align:left; max-height:80vh; overflow-y:auto;">
+    <h3 style="margin-top:0;">Terms of Service</h3>
+    <p>By using OriginProof, you confirm you have legal authority to upload and verify submitted files. OriginProof provides cryptographic SHA-256 hashing and UTC timestamping as a technical chain-of-custody tool and does not provide formal legal advice.</p>
+    <p>Subscriptions renew monthly via Stripe and may be cancelled anytime. Support: <a href="mailto:thehabitstudio.shop@gmail.com" style="color:#38bdf8;">thehabitstudio.shop@gmail.com</a>.</p>
+    <button onclick="document.getElementById('termsModal').style.display='none';" class="btn btn-primary" style="margin-top:12px;">Close</button>
+  </div>
+</div></footer>
   </div>
 </body>
 </html>
